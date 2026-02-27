@@ -1,6 +1,3 @@
-// Dados em memória + funções auxiliares
-// Mantém bem simples pra servir de base pra 2ª parte da AV1.
-
 let proximoId = 3;
 
 export const tarefas = [

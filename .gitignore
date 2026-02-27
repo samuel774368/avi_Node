@@ -1,15 +1,11 @@
-# dependencies
 node_modules/
 
-# logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# OS / Editor
 .DS_Store
 Thumbs.db
 .vscode/
 
-# env
 .env
