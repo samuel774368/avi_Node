@@ -1,0 +1,20 @@
+{
+  "name": "av1-api-node-express",
+  "version": "1.0.0",
+  "description": "API simples (AV1) com Node.js + Express e dados em memória.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
